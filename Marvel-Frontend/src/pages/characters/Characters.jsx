@@ -328,3 +328,4 @@ function Characters({ userToken }) {
 }
 
 export default Characters;
+//build trigger
